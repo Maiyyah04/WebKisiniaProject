@@ -408,7 +408,7 @@ export default function CustomerDashboard() {
                     {cart.length > 0 && (
                       <div className="cart-summary">
                         <span>Items: {getCartItemCount()}</span>
-                        <span className="total">Total: ${getTotalPrice()}</span>
+                        <span className="total">Total: TZS {getTotalPrice()}</span>
                       </div>
                     )}
                   </div>
@@ -450,7 +450,7 @@ export default function CustomerDashboard() {
                           </div>
                           <div className="card-content">
                             <h3>{visinia.name}</h3>
-                            <p className="price">${visinia.price}</p>
+                            <p className="price">TZS {visinia.price}</p>
                             {visinia.description && (
                               <div className="description-section">
                                 <p className="description">
@@ -515,7 +515,7 @@ export default function CustomerDashboard() {
                           </span>
                         </div>
                         <p className="total-price">
-                          <strong>Total:</strong> ${booking.total_price}
+                          <strong>Total:</strong> TZS {booking.total_price}
                         </p>
                         {booking.notes && (
                           <p className="notes">
@@ -563,17 +563,17 @@ export default function CustomerDashboard() {
             <div className="cart-items">
               {cart.map(item => (
                 <div key={item.id} className="cart-item">
-                  <div className="item-info">
-                    <h4>{item.name}</h4>
-                    <p className="item-price">${item.price} x {item.quantity}</p>
-                  </div>
+                    <div className="item-info">
+                      <h4>{item.name}</h4>
+                      <p className="item-price">TZS {item.price} x {item.quantity}</p>
+                    </div>
                   <div className="quantity-control">
                     <button onClick={() => handleUpdateQuantity(item.id, item.quantity - 1)}>−</button>
                     <span>{item.quantity}</span>
                     <button onClick={() => handleUpdateQuantity(item.id, item.quantity + 1)}>+</button>
                   </div>
                   <div className="item-total">
-                    ${(item.price * item.quantity).toFixed(2)}
+                    TZS {(item.price * item.quantity).toFixed(2)}
                   </div>
                   <button 
                     className="remove-btn"
@@ -586,7 +586,7 @@ export default function CustomerDashboard() {
             </div>
 
             <div className="order-total">
-              <strong>Total: ${getTotalPrice()}</strong>
+              <strong>Total: TZS {getTotalPrice()}</strong>
             </div>
 
             <form onSubmit={handlePlaceOrder} className="modal-form">

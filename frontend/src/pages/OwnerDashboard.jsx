@@ -458,7 +458,7 @@ export default function OwnerDashboard() {
                       </div>
                       <div className="card-content">
                         <h3>{visinia.name}</h3>
-                        <p className="price">${visinia.price}</p>
+                        <p className="price">TZS {visinia.price}</p>
                         {visinia.description && (
                           <p className="description">{visinia.description}</p>
                         )}
@@ -532,7 +532,7 @@ export default function OwnerDashboard() {
                             {booking.status}
                           </span>
                         </div>
-                        <div className="total">${booking.total_price}</div>
+                               <div className="total">TZS {booking.total_price}</div>
                         <div className="actions">
                           {booking.status === 'PENDING' && (
                             <>

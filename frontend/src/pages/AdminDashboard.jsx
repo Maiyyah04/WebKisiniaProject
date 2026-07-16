@@ -603,7 +603,7 @@ export default function AdminDashboard() {
                             </span>
                           </div>
                           <div className="table-cell">
-                            <span className="price">${booking.total_price}</span>
+                            <span className="price">TZS {booking.total_price}</span>
                           </div>
                           <div className="table-cell">
                             <div className="action-buttons">
@@ -658,7 +658,7 @@ export default function AdminDashboard() {
                         </div>
                         <div className="card-content">
                           <h3>{visinia.name}</h3>
-                          <p className="price">${visinia.price}</p>
+                          <p className="price">TZS {visinia.price}</p>
                           <p className="restaurant">📍 {visinia.restaurant_name}</p>
                           {visinia.description && (
                             <div className="description-section">
@@ -670,7 +670,7 @@ export default function AdminDashboard() {
                                   className="view-more-btn"
                                   onClick={() => handleViewDescription(visinia.name, visinia.description)}
                                 >
-                                  View More
+                                          <p className="price">TZS {visinia.price}</p>
                                 </button>
                               )}
                             </div>
