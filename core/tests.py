@@ -1,11 +1,15 @@
+<<<<<<< HEAD
 import os
 from importlib import reload
 
+=======
+>>>>>>> 6370f2b414b2354984f54b9738c0b5509fadad0d
 from django.test import TestCase
 from django.contrib.auth.models import User
 from rest_framework.test import APIClient
 from rest_framework import status
 from .models import UserProfile, Restaurant, Visinia, Booking
+<<<<<<< HEAD
 import kisinia_project.settings as settings_module
 
 
@@ -17,6 +21,8 @@ class SettingsConfigurationTestCase(TestCase):
             reloaded_settings.DATABASES['default']['ENGINE'],
             'django.db.backends.sqlite3'
         )
+=======
+>>>>>>> 6370f2b414b2354984f54b9738c0b5509fadad0d
 
 
 class AuthenticationTestCase(TestCase):
