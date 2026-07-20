@@ -86,8 +86,6 @@ WSGI_APPLICATION = 'kisinia_project.wsgi.application'
 # Database
 # https://docs.djangoproject.com/en/6.0/ref/settings/#databases
 
-
-<<<<<<< HEAD
 DATABASE_URL = os.getenv('DATABASE_URL')
 
 if DATABASE_URL:
@@ -104,14 +102,6 @@ else:
             'NAME': BASE_DIR / 'db.sqlite3',
         }
     }
-=======
-DATABASES = {
-    'default': dj_database_url.config(
-        default=os.environ.get('DATABASE_URL')
-    )
-}
->>>>>>> 6370f2b414b2354984f54b9738c0b5509fadad0d
-
 
 
 # Password validation

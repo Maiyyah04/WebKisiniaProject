@@ -17,10 +17,7 @@ Including another URLconf
 from django.conf import settings
 from django.contrib import admin
 from django.urls import path, include
-<<<<<<< HEAD
 from django.views.generic import RedirectView
-=======
->>>>>>> 6370f2b414b2354984f54b9738c0b5509fadad0d
 from drf_yasg.views import get_schema_view
 from drf_yasg import openapi
 from django.conf.urls.static import static
@@ -42,10 +39,7 @@ schema_view = get_schema_view(
 )
 
 urlpatterns = [
-<<<<<<< HEAD
     path('', RedirectView.as_view(url='/swagger/', permanent=False), name='home'),
-=======
->>>>>>> 6370f2b414b2354984f54b9738c0b5509fadad0d
     path('admin/', admin.site.urls),
     path('api/', include('core.urls')),
     
